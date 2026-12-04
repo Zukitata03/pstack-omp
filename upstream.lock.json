@@ -1,7 +1,7 @@
 {
-  "commit": "49bee94fc8ff73daa26479d9e228131f4ade5d49",
-  "tree": "ee608fe32cc8c846e6d265c54f0e214afeff5bfa",
-  "version": "0.15.50",
+  "commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+  "tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363",
+  "version": "0.15.51",
   "forkRevision": 2,
   "reviewed": {
     "docs/harness/claude-code.md": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae",
